@@ -1,185 +1,184 @@
+# Wathiq | وثّق
 
-# 📋 Wathiq | Order Management Dashboard
+Wathiq is a smart order management and execution documentation platform built to help businesses manage customer orders, assign field executors, track progress, upload proof of execution, and improve service quality through ratings and analytics.
 
-### Arabic Order Management & Administration System
-
-**HTML5 | CSS3 | JavaScript | RTL Design | Responsive Web Design**
-
-Wathiq is an Arabic order management dashboard designed to provide an organized and intuitive interface for tracking orders, assigning tasks, and managing administrative workflows.
-
-The project focuses on responsive web interfaces, right-to-left (RTL) layouts, and practical dashboard functionality for Arabic-speaking users.
-
-Developed by **Omar Allozi**.
+The platform includes a **web admin dashboard** and **mobile interfaces** for both customers and executors, making the full workflow smooth from order creation to final documentation and customer review.
 
 ---
 
-## 🚀 Key Features
+## Overview
 
-### 📊 Administrative Dashboard
-- Organized overview of management activities
-- Dashboard navigation and interface components
-- Clear presentation of operational information
+Wathiq helps businesses manage service requests and product-related tasks with a clear operational flow:
 
-### 📦 Order Management
-- Order tracking interfaces
-- Order status management views
-- Organized order information
-- Interactive administrative workflows
+- Receive customer orders
+- Assign executors
+- Track order status
+- Upload photo/video proof
+- Share documentation with customers
+- Collect ratings and feedback
+- Monitor performance through reports and analytics
 
-### 👥 Executor Management
-- Interfaces for managing service executors
-- Task and order assignment workflows
-- Organized management views
-
-### 🧑‍💼 User Interfaces
-- Administrator dashboard
-- Customer-related interface screens
-- Service executor interface screens
-
-### 📈 Reports & Management
-- Administrative reporting interfaces
-- Business activity overview
-- Organized data presentation
-
-### 🌐 Arabic RTL Support
-- Right-to-left interface layout
-- Arabic-friendly navigation
-- Responsive design for different screen sizes
-
-### ⚡ Interactive Frontend
-- JavaScript-based interface interactions
-- Dynamic navigation elements
-- Responsive dashboard components
+This makes Wathiq suitable for businesses that need **field execution tracking**, **proof-based delivery**, and **operational transparency**.
 
 ---
 
-## 🛠️ Technology Stack
+## Key Features
 
-| Category | Technologies |
-|----------|--------------|
-| Structure | HTML5 |
-| Styling | CSS3 |
-| Interactivity | JavaScript |
-| Interface | Arabic RTL |
-| Design | Responsive Web Design |
-| Version Control | Git, GitHub |
+### Order Management
+- Create and manage orders
+- Filter orders by date, status, service, executor, and region
+- View full order details in a side panel or detailed page
+- Track order lifecycle from creation to completion
+
+### Executor Assignment
+- Assign orders to executors
+- Reassign executors when needed
+- Track executor performance and completion rates
+- Monitor active and pending tasks
+
+### Execution Documentation
+- Upload images and videos as proof of execution
+- Add notes and observations during execution
+- Track upload progress
+- Store all execution media in an organized workflow
+
+### Customer Experience
+- Customers can follow order status
+- Customers can view proof of execution
+- Customers can submit ratings and feedback
+- Customer-facing mobile experience for easy order follow-up
+
+### Ratings & Feedback
+- Collect service ratings
+- Track positive, average, and negative reviews
+- Analyze customer comments and repeated issues
+- Export evaluations for reporting
+
+### Reports & Analytics
+- View total orders, completed orders, pending orders, and average execution time
+- Analyze performance by service type, executor, region, and time period
+- Review revenue and activity trends
+- Monitor operational KPIs in one place
+
+### Settings & Integrations
+- Manage users and permissions
+- Notification settings
+- System settings and branding
+- Integrations with external tools and services
 
 ---
 
-## 🏗️ Application Structure
+## Workflow
 
-The project is designed around several administrative interface areas.
+Wathiq follows a practical execution flow:
 
-```text
-Wathiq Dashboard
-       |
-       +-- Administrative Overview
-       |
-       +-- Order Management
-       |
-       +-- Task Assignment
-       |
-       +-- Executor Management
-       |
-       +-- Customer Interfaces
-       |
-       +-- Reports
-       |
-       +-- Settings
-```
-
-The frontend provides an organized interface for interacting with order-related management workflows.
+1. Order is received from the connected store or system
+2. Order is assigned to an executor
+3. Executor starts execution
+4. Images/videos are uploaded as proof
+5. Documentation becomes ready for customer review
+6. Customer views the documentation
+7. Customer leaves a rating and feedback
 
 ---
 
-## 💻 Getting Started
+## Screenshots
 
-### Requirements
+## Web Dashboard
 
-- Modern web browser
-- Git (optional)
-- Code editor such as VS Code
+### Main Dashboard
+![Wathiq Web Dashboard](screenshots/web-dashboard.png)
 
-### 1. Clone the Repository
+### Orders Management
+![Wathiq Orders Management](screenshots/web-orders.png)
+
+### Order Details
+![Wathiq Order Details](screenshots/web-order-details.png)
+
+### Ratings & Feedback
+![Wathiq Ratings and Feedback](screenshots/web-ratings.png)
+
+### Reports and Analytics
+![Wathiq Reports and Analytics](screenshots/web-reports-analytics.png)
+
+### Settings and Integrations
+![Wathiq Settings and Integrations](screenshots/web-settings-integrations.png)
+
+### Analytics Overview
+![Wathiq Analytics Overview](screenshots/web-analytics-overview.png)
+
+---
+
+## Mobile Experience
+
+### Mobile Upload Flow
+![Wathiq Mobile Upload Flow](screenshots/mobile-upload-flow.png)
+
+### Customer Mobile App
+![Wathiq Customer Mobile App](screenshots/mobile-customer-app.png)
+
+### Executor Mobile App
+![Wathiq Executor Mobile App](screenshots/mobile-executor-app.png)
+
+---
+
+## Modules
+
+Wathiq includes the following main modules:
+
+- Dashboard
+- Orders
+- Order Assignment
+- Executors
+- Customers
+- Ratings
+- Reports
+- Users
+- Integrations
+- Settings
+- Mobile Upload Experience
+- Customer Mobile Experience
+- Executor Mobile Experience
+
+---
+
+## Use Cases
+
+Wathiq can be used in scenarios such as:
+
+- Product/service execution tracking
+- Field service documentation
+- Proof of delivery or proof of execution
+- Media-based confirmation workflows
+- Customer follow-up after service completion
+- Multi-user operational management
+
+---
+
+## Benefits
+
+- Improves operational visibility
+- Reduces manual follow-up
+- Organizes execution media clearly
+- Helps businesses track team performance
+- Enhances customer trust with documented proof
+- Provides actionable insights through reports and analytics
+
+---
+
+## Project Highlights
+
+- Clean Arabic RTL interface
+- Modern dashboard design
+- Structured operational workflow
+- Customer and executor mobile experiences
+- Rich reporting and performance monitoring
+- Integrated documentation process with media uploads
+
+---
+
+## Repository Structure
 
 ```bash
-git clone https://github.com/alshawq/wathiq-dashboard.git
-cd wathiq-dashboard
-```
-
-### 2. Run the Application
-
-Locate the main HTML entry file in the repository.
-
-Open the entry page in a web browser.
-
-If the application uses browser modules or requires a local HTTP server, use a development server such as VS Code Live Server.
-
-### 3. Explore the Dashboard
-
-Navigate through the available dashboard screens to explore the implemented interface features.
-
----
-
-## 📱 Responsive Design
-
-Wathiq focuses on supporting a clear and practical user interface across different screen sizes.
-
-The interface is designed with Arabic right-to-left layout considerations.
-
----
-
-## 📷 Screenshots
-
-Application screenshots can be added here:
-
-- Main Dashboard
-- Order Management
-- Executor Management
-- Reports
-- Customer Interface
-- Settings
-
----
-
-## 🎯 Project Objectives
-
-- Simplify order management interfaces
-- Organize administrative workflows
-- Improve navigation and usability
-- Provide an Arabic-friendly management experience
-- Demonstrate frontend development skills
-- Build responsive business dashboard interfaces
-
----
-
-## ✅ Project Status
-
-**Completed Frontend Dashboard Project**
-
-The project demonstrates Arabic RTL dashboard development and interactive order management interfaces.
-
-External e-commerce integrations and production backend services are not claimed as part of this frontend documentation.
-
----
-
-## 👨‍💻 Developer
-
-**Omar Allozi**
-
-Full-Stack Developer
-Amman, Jordan
-
-### Connect With Me
-
-**GitHub:**  
-https://github.com/alshawq
-
-**LinkedIn:**  
-https://www.linkedin.com/in/omar-allozi-612b69451
-
----
-
-⭐ Feel free to explore the project source code.
-
-**Designed & Developed by Omar Allozi**
+screenshots/
+README.md
